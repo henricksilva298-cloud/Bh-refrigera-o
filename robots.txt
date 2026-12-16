@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bh-refrigeracao-karlos9.vercel.app/sitemap.xml
